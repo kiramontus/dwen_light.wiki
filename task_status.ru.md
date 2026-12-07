@@ -1,7 +1,7 @@
 # Статусная модель
 
 
-<img alt="Описание картинки" src="images/task_status.png" width="400"/>
+<img alt="Описание картинки" src="features/images/task_status.png" width="400"/>
 
 
 ## WAIT
